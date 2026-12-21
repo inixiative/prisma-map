@@ -1,0 +1,2 @@
+# Prisma string-literal escape table maps '0' -> NUL
+src/schemaText.ts	raw-nul-separator
