@@ -6,7 +6,7 @@
       "name": "@inixiative/prisma-map",
       "devDependencies": {
         "@biomejs/biome": "2.5.2",
-        "@inixiative/config": "^0.5.377",
+        "@inixiative/config": "^0.5.378",
         "@types/bun": "1.4.4",
         "@types/node": "^25.3.5",
         "lefthook": "2.1.9",
@@ -86,7 +86,7 @@
 
     "@esbuild/win32-x64": ["@esbuild/win32-x64@0.27.3", "", { "os": "win32", "cpu": "x64" }, "sha512-4uJGhsxuptu3OcpVAzli+/gWusVGwZZHTlS63hh++ehExkVT8SgiEf7/uC/PclrPPkLhZqGgCTjd0VWLo6xMqA=="],
 
-    "@inixiative/config": ["@inixiative/config@0.5.377", "", { "peerDependencies": { "@biomejs/biome": ">=2.5.0", "tsup": ">=8.5.0", "typescript": ">=6.0.0" }, "optionalPeers": ["@biomejs/biome", "tsup", "typescript"], "bin": { "inixiative-config": "dist/cli.js" } }, "sha512-lV8Z5z6JJuMBkpWAuvEURCJwkvbJz4HE4rk+zVnN1m/6e5R2Du/6Gmo4Al/PUAX5loEVhNpiqdlwZopk7FUtNQ=="],
+    "@inixiative/config": ["@inixiative/config@0.5.378", "", { "peerDependencies": { "@biomejs/biome": ">=2.5.0", "tsup": ">=8.5.0", "typescript": ">=6.0.0" }, "optionalPeers": ["@biomejs/biome", "tsup", "typescript"], "bin": { "inixiative-config": "dist/cli.js" } }, "sha512-2cMX52GfY5sybT3Pe0Y/cGkkZOukDZwYOFpN4VPks2ojZ6Nyk3vG1HNi6Nlc7b2POEp3wVFggrAZ7e4zEd8/1w=="],
 
     "@jridgewell/gen-mapping": ["@jridgewell/gen-mapping@0.3.13", "", { "dependencies": { "@jridgewell/sourcemap-codec": "^1.5.0", "@jridgewell/trace-mapping": "^0.3.24" } }, "sha512-2kkt/7niJ6MgEPxF0bYdQ6etZaA+fQvDcLKckhy1yIQOzaoKjBBjSj63/aLVjYE3qhRt5dvM+uUyfCg6UKCBbA=="],
 
